@@ -1,0 +1,24 @@
+* {
+    box-sizing: border-box;
+}
+
+
+
+:root {
+    --primary-color: #a0025c; 
+    padding: 0;
+    margin: 0;
+
+}
+
+.sign, .start {
+    background-color: var(--primary-color);
+}
+
+.line {
+    height: 1px;
+}
+
+.sign:hover {
+     color: #64043a;
+}
